@@ -1,6 +1,7 @@
+--extra-index-url https://download.pytorch.org/whl/cpu
 transformers>=4.40.0
-torch
-streamlit
-huggingface_hub
-sentencepiece
-protobuf
+torch>=2.2.0
+streamlit>=1.35.0
+huggingface_hub>=0.23.0
+sentencepiece>=0.2.0
+protobuf>=4.25.0
